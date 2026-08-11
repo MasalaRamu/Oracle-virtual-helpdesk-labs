@@ -77,8 +77,3 @@ ping 10.1.10.4
    2. Deploy Base Nodes: Install one instance of Windows Server 2016 alongside multiple client Windows machine nodes.
    3. Map Network Hardware: Adjust each virtual machine's settings to bind their primary network interface cards exclusively to the shared Host-Only network layer.
    4. Input Static Metrics: Log into each respective guest OS layer and type the exact TCP/IP network addresses documented in the network scheme matrix above.
-
-
-[1] [https://www.facebook.com](https://www.facebook.com/netwithisrar/videos/ccna-200-301-lab-guide-complete-packet-tracer-labs-if-youre-preparing-for-ccna-t/1982400999361710/)
-[2] [https://www.serveracademy.com](https://www.serveracademy.com/courses/building-your-it-lab/how-to-install-windows-server-2016-on-your-virtual-machine)
-[3] [https://community.spiceworks.com](https://community.spiceworks.com/t/dhcp-and-nic-teaming-in-virtual-box/831418)
